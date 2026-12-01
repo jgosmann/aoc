@@ -62,7 +62,10 @@ impl<'input> Solver<'input> for SolverImpl<'input> {
             })
             .sum();
 
-        Ok(Solution::with_description("Calibration sum (part 2)", solution.to_string()))
+        Ok(Solution::with_description(
+            "Calibration sum (part 2)",
+            solution.to_string(),
+        ))
     }
 }
 

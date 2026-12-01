@@ -132,9 +132,7 @@ async fn add_module_declaration(path: impl AsRef<Path>, days_to_add: &[u32]) -> 
                 days_to_add
                     .iter()
                     .map(|day| format!("    pub mod day{day};"))
-                    .chain(std::iter::once(format!(
-                        "    {MODULE_DECLARATION_MARKER}"
-                    )))
+                    .chain(std::iter::once(format!("    {MODULE_DECLARATION_MARKER}")))
                     .collect::<Vec<_>>()
                     .join("\n")
             } else {
